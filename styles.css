@@ -444,3 +444,16 @@ html[lang="en"] .intro-title em {
 .paper-cover-contain{object-fit:contain!important;object-position:center!important;background:#fff;}
 /* Project figure status is metadata below the figure, never an image overlay. */
 .project-content>.project-evidence-chip{position:static;display:inline-flex;align-self:flex-start;max-width:100%;margin:0 0 12px;padding:4px 8px;font-size:9px;line-height:1.45;background:var(--soft);border:1px solid var(--line);border-radius:7px;color:var(--muted);pointer-events:none;}
+
+
+/* Institution emblems: preserve original proportions on both themes. */
+.timeline-item.institution-item{grid-template-columns:76px minmax(0,1fr) auto;gap:16px;align-items:start}
+.institution-mark{display:grid;place-items:center;width:72px;height:72px;padding:5px;border-radius:12px;background:#fff;border:1px solid #e3e4e8;color:#353b59;font-size:14px;font-weight:800;flex-shrink:0}
+.institution-mark img{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.institution-mark [hidden]{display:none!important}
+.institution-copy{min-width:0}
+.institution-kicker{display:block;font-size:10px;line-height:1.4;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:5px}
+.timeline-item.institution-item h3{font-size:16px;line-height:1.35;margin:0 0 5px;letter-spacing:-.02em}
+.timeline-item.institution-item .organization{font-size:12px;font-weight:600;line-height:1.55;margin-bottom:5px}
+.institution-item .timeline-date{text-align:right;white-space:nowrap;padding-top:3px}
+@media(max-width:760px){.timeline-item.institution-item{grid-template-columns:60px minmax(0,1fr);gap:6px 12px}.institution-item .institution-mark{grid-row:1 / span 2;width:56px;height:56px;padding:4px;border-radius:10px}.institution-item .institution-copy{grid-column:2}.institution-item .timeline-date{grid-column:2;text-align:left;padding:0}.timeline-item.institution-item h3{font-size:15px}}
