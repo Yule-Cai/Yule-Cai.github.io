@@ -457,3 +457,8 @@ html[lang="en"] .intro-title em {
 .timeline-item.institution-item .organization{font-size:12px;font-weight:600;line-height:1.55;margin-bottom:5px}
 .institution-item .timeline-date{text-align:right;white-space:nowrap;padding-top:3px}
 @media(max-width:760px){.timeline-item.institution-item{grid-template-columns:60px minmax(0,1fr);gap:6px 12px}.institution-item .institution-mark{grid-row:1 / span 2;width:56px;height:56px;padding:4px;border-radius:10px}.institution-item .institution-copy{grid-column:2}.institution-item .timeline-date{grid-column:2;text-align:left;padding:0}.timeline-item.institution-item h3{font-size:15px}}
+
+/* Long summer-school dates may wrap rather than squeezing the institution name. */
+.timeline-item.summer-school-item.institution-item{border-left:1px solid var(--line)}
+.summer-school-item.institution-item .timeline-date{white-space:normal;max-width:112px}
+@media(max-width:760px){.summer-school-item.institution-item .timeline-date{max-width:none}}

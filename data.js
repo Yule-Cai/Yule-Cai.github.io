@@ -62,6 +62,7 @@ window.YULE_DATA = {
       period: 'Aug 4–8, 2025', periodZh: '2025 年 8 月 4–8 日',
       name: {en:'Data Science Summer School 2025', zh:'2025 数据科学暑期学校'},
       org: {en:'Hertie School Data Science Lab', zh:'Hertie School Data Science Lab'},
+      logo: 'assets/hertie-dsl-mark.svg', initials: 'HSL',
       desc: {en:'Participated in the online Data Science Summer School, directed by Prof. Simon Munzert.', zh:'参加由 Simon Munzert 教授指导的线上数据科学暑期学校。'},
       link: 'https://www.hertie-school.org/en/sustainability/news/detail/content/data-democracy-from-zero-to-ai-agent-in-five-days'
     }
