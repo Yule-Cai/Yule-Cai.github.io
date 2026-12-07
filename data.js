@@ -26,6 +26,7 @@ window.YULE_DATA = {
     ]
   },
   news: [
+    {date:'2026.12', en:'Admitted to Sejong University, South Korea, as an exchange student for Spring 2027.', zh:'收到韩国世宗大学 2027 年春季学期交换生录取通知。', type:'Exchange', typeZh:'交换录取'},
     {date:'2026.11', en:'Made the LLM Task Recovery research repository public, including code, experiment scripts, recovery figures and pretrained checkpoints.', zh:'公开 LLM Task Recovery 研究仓库，提供代码、实验脚本、恢复过程图及预训练模型权重。', url:'https://github.com/Yule-Cai/llm_task_recovery', type:'Open source'},
     {date:'2026.05', en:'Our first-author survey on causal inference and introspective robotics was accepted by Nonlinear Dynamics.', zh:'关于因果推断与机器人内省决策的一作综述被 Nonlinear Dynamics 接收。', url:'https://doi.org/10.1007/s11071-026-12695-2', type:'Journal'},
     {date:'2026.05', en:'Our first-author work on edge-intelligent RL–LLM navigation was accepted by JKSUCIS.', zh:'关于边缘智能 RL–LLM 机器人导航的一作研究被 JKSUCIS 接收。', url:'https://doi.org/10.1007/s44443-026-00870-9', type:'Journal'},
@@ -68,5 +69,6 @@ window.YULE_DATA = {
     }
   ],
   service: [{title:'Peer reviewer',org:'Springer Nature journals',period:'2026 — Present', en:'Selected reviewing venues: Scientific Reports, Discover Artificial Intelligence, Artificial Intelligence Review, Discover Robotics, and The Journal of Supercomputing. Individual confidential manuscript details are not published.',zh:'审稿期刊包括 Scientific Reports、Discover Artificial Intelligence、Artificial Intelligence Review、Discover Robotics 与 The Journal of Supercomputing。未公开受审稿件的保密细节。'}],
-  education:[{degree:'B.Sc. in Information Technology',degreeZh:'信息技术理学学士（在读）',school:'Universiti Utara Malaysia',logo:'https://www.uum.edu.my/images/2022/07/04/third-01.png',initials:'UUM',period:'2025 — Present'}]
+  education:[{degree:'B.Sc. in Information Technology',degreeZh:'信息技术理学学士（在读）',school:'Universiti Utara Malaysia',logo:'https://www.uum.edu.my/images/2022/07/04/third-01.png',initials:'UUM',period:'2025 — Present'},
+    {school:'Sejong University',schoolZh:'世宗大学',degree:'Incoming Exchange Student · Seoul, South Korea',degreeZh:'即将赴韩交换学习 · 韩国首尔',logo:'https://en.sejong.ac.kr/_res/sejong/news/img/promotion/img-logo01.png',initials:'SJU',period:'Spring 2027',periodZh:'2027 年春季'}]
 };
