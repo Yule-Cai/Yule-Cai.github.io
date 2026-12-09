@@ -49,6 +49,7 @@ window.YULE_DATA = {
     {num:'03',stage:{en:'IN DEVELOPMENT',zh:'开发验证中'},title:{en:'Feedback-Driven Team Learning',zh:'反馈驱动的团队学习'},text:{en:'When should execution feedback update high-level coordination rather than only low-level robot actions?',zh:'什么样的执行反馈应当改变高层团队协作，而非仅修正底层动作？'}}
   ],
   researchExperience: [
+    {period:'',institution:{en:'We Young Open Lab',zh:'We Young Open Lab（未泱）'},role:{en:'Research Team Member',zh:'科研团队成员'},logo:'assets/weyoung-open-lab-logo.png',initials:'WY',desc:{en:'A research-oriented lab focused on intelligent systems and interdisciplinary AI applications, including robotics and machine learning.',zh:'聚焦智能系统与跨学科人工智能应用的科研团队，研究方向包括机器人与机器学习。'},link:'https://github.com/weyoung-open-lab',linkLabel:{en:'Lab GitHub ↗',zh:'实验室 GitHub ↗'}},
     {period:'2026',institution:{en:'Tsinghua University',zh:'清华大学'},department:{en:'Department of Electronic Engineering',zh:'电子工程系'},logo:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tsinghua_University_Logo.svg/1280px-Tsinghua_University_Logo.svg.png',initials:'THU',role:{en:'Research internship · SenseLab',zh:'科研实习 · SenseLab'},org:{en:'Department of Electronic Engineering, Tsinghua University',zh:'清华大学电子工程系 · SenseLab'},desc:{en:'Contributed to the KA-IHO mobile-robot path-planning research, with published work in Sensors (2026). Internship dates and additional responsibilities are not listed.',zh:'参与 KA-IHO 移动机器人路径规划研究，相关成果发表于 Sensors（2026）。不列出尚未核实的实习起止时间或额外职责。'},link:'https://doi.org/10.3390/s26082416'}
   ],
   projects: [
